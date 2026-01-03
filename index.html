@@ -4,13 +4,125 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <style>
 
-        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+        }
+        .main{
+            width: 100%;
+            height: 100%;
+            background-color: rgb(93, 93, 236);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .panel{
+            width: 40%;
+            height: 60%;
+            background-color: whitesmoke;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .top{
+            width: 100%;
+            height: 50px;
+            /* background-color: rgb(57, 57, 97); */
+            color: black;
+            padding: 20px;
+            border-bottom: 1px solid black;
+        }
+        .top h2{
+            text-align: center;
+        }
+        .form{
+            margin-top: 30px;
+        }
+        .form .amount h4{
+            font-size: 20px;
+            color: rgb(31, 31, 31);
+            text-align: center;
+        }
+        .amount input{
+            width: 15%;
+            margin-left: 210px;
+            text-align: center;
+        }
+        .dropdown{
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .dropdown h3{
+            color: rgb(31, 31, 31);
+        }
+        .msg h4{
+            text-align: center;
+            margin-top: 30px;
+            font-size: 20px;
+            color: rgb(31, 31, 31);
+        }
+        .btn{
+            margin-top: 10px;
+            margin-left: 200px;
+        }
+        .btn button{
+            padding: 5px;
+        }
+
 
     </style>
 </head>
 <body>
-    
+    <div class="main">
+        <div class="panel">
+            <div class="top">
+                <h2>Currency Converter</h2>
+                <div class="form">
+                    <div class="amount">
+                        <h4>Enter Amount</h4>
+                        <input type="text" value="100">
+                    </div>
+                    <div class="dropdown">
+                        <div class="from">
+                        <h3>From</h3>
+                        <img src="https://flagsapi.com/US/flat/64.png">
+                        <select name="from">
+                            <option value="usd">USD</option>
+                            <option value="inr">INR</option>
+                        </select>
+                        </div>
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                        <div class="to">
+                        <h3>To</h3>
+                        <img src="https://flagsapi.com/IN/flat/64.png">
+                        <select name="to">
+                            <option value="inr">INR</option>
+                            <option value="usd">USD</option>
+                        </select>
+                        </div>
+                    </div>
+                    <div class="msg">
+                        <h4>1 USD = 80 INR</h4>
+                    </div>
+                    <div class="btn">
+                        <button>Get Exchange Rate</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
 </body>
 </html>
